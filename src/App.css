@@ -1,0 +1,298 @@
+.app-shell {
+  min-height: 100vh;
+  padding: 28px;
+}
+
+.topbar {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(240px, 520px);
+  gap: 24px;
+  align-items: end;
+  padding: 22px 0 18px;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  color: #2f6f62;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1 {
+  color: #202124;
+  font-size: clamp(2.2rem, 7vw, 4.6rem);
+  line-height: 0.95;
+}
+
+h2 {
+  color: #202124;
+  font-size: 1.1rem;
+}
+
+h3 {
+  color: #202124;
+  font-size: 0.98rem;
+}
+
+.tagline {
+  color: #5f6368;
+  font-size: 1rem;
+  max-width: 48ch;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 10px 0 22px;
+}
+
+button,
+select,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  border: 1px solid #d8d2c4;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #202124;
+  cursor: pointer;
+  min-height: 42px;
+  padding: 9px 14px;
+}
+
+button:hover {
+  border-color: #2f6f62;
+}
+
+button:focus-visible,
+select:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(47, 111, 98, 0.2);
+  outline-offset: 2px;
+}
+
+.tabs button {
+  min-width: 106px;
+  font-weight: 700;
+}
+
+.tabs button.active {
+  background: #202124;
+  border-color: #202124;
+  color: #ffffff;
+}
+
+.workspace {
+  display: grid;
+  gap: 18px;
+}
+
+.two-column {
+  grid-template-columns: minmax(300px, 0.95fr) minmax(320px, 1.05fr);
+  align-items: start;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #ddd7cb;
+  border-radius: 8px;
+  box-shadow: 0 14px 40px rgba(32, 33, 36, 0.08);
+  padding: 18px;
+}
+
+.panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.panel-heading span {
+  border: 1px solid #e6dfd4;
+  border-radius: 999px;
+  color: #2f6f62;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  white-space: nowrap;
+}
+
+.form-panel,
+.output-panel {
+  min-height: 560px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.profile-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+label {
+  color: #4b4f52;
+  display: grid;
+  gap: 7px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+  text-align: left;
+}
+
+select,
+input,
+textarea {
+  width: 100%;
+  border: 1px solid #d8d2c4;
+  border-radius: 8px;
+  background: #fbfaf7;
+  color: #202124;
+  box-sizing: border-box;
+  padding: 11px 12px;
+}
+
+textarea {
+  min-height: 118px;
+  resize: vertical;
+}
+
+.primary-action {
+  width: 100%;
+  background: #2f6f62;
+  border-color: #2f6f62;
+  color: #ffffff;
+  font-weight: 800;
+}
+
+.primary-action:hover {
+  background: #25584e;
+  border-color: #25584e;
+}
+
+.action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.action-row button {
+  min-height: 36px;
+  padding: 7px 12px;
+}
+
+pre {
+  margin: 0;
+  min-height: 420px;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  border: 1px solid #e6dfd4;
+  border-radius: 8px;
+  background: #fbfaf7;
+  color: #202124;
+  font-family: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  padding: 16px;
+}
+
+.status {
+  color: #2f6f62;
+  font-weight: 800;
+  margin-top: 10px;
+}
+
+.draft-list {
+  display: grid;
+  gap: 14px;
+}
+
+.draft-card {
+  border: 1px solid #e6dfd4;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.draft-card > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.draft-card p,
+.helper-text,
+.empty {
+  color: #6a6f73;
+}
+
+.draft-card pre {
+  min-height: 140px;
+  margin-bottom: 10px;
+}
+
+.helper-text {
+  margin-top: 2px;
+  max-width: 70ch;
+}
+
+@media (max-width: 860px) {
+  .app-shell {
+    padding: 18px;
+  }
+
+  .topbar,
+  .two-column {
+    grid-template-columns: 1fr;
+  }
+
+  .form-panel,
+  .output-panel {
+    min-height: auto;
+  }
+
+  .profile-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .app-shell {
+    padding: 14px;
+  }
+
+  .form-grid,
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    padding: 14px;
+  }
+
+  .panel-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  pre {
+    min-height: 320px;
+  }
+}
